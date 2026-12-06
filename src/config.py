@@ -119,10 +119,10 @@ config = {
         # ["src.tasks.MyOneTimeWithAGroup", "MyOneTimeWithAGroup"],
         # ["src.tasks.MyOneTimeWithAGroup2", "MyOneTimeWithAGroup2"],
         # ["src.tasks.MyOneTimeWithBGroup", "MyOneTimeWithBGroup"],
-        ["ok", "DiagnosisTask"],
+        ["src.tasks.DiagnosisTask", "DiagnosisTask"],
     ],
     "trigger_tasks": [
         ["src.tasks.AutoSkipDialogTask", "AutoSkipDialogTask"],
     ],  # 剧情跳过任务由触发式执行器定期检测
-    "custom_tabs": [["src.ui.MyTab", "MyTab"]],  # 可选, 自定义UI, 显示在侧边栏
+    "custom_tabs": [],  # 可选, 自定义UI, 显示在侧边栏
 }

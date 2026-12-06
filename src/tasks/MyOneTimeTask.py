@@ -10,6 +10,7 @@ class MyOneTimeTask(BaseINTask):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.name = "点击触发运行任务"
+        self.visible = self.debug
         self.description = "用户点击时调用run方法"
         self.icon = FluentIcon.SYNC
         self.default_config.update({
